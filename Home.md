@@ -7,4 +7,4 @@
 - 변정섭 : https://github.com/BJS-kr
 
 ## 🛠 Front-End 기술스택
-<img src="https://user-images.githubusercontent.com/59644518/131254630-54d87a90-f65a-4b25-bfdd-ae49c8bd5271.png" width="576px" height="376px" />
+<img src="https://user-images.githubusercontent.com/59644518/131254630-54d87a90-f65a-4b25-bfdd-ae49c8bd5271.png" width="571px" height="544px" />
