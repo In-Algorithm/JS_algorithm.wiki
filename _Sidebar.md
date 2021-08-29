@@ -1,4 +1,4 @@
-#Front-End
+# Front-End
 ### 📌 Project
 ### 📄 Rules 
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/Rules">그라운드 룰</a>
@@ -8,7 +8,7 @@
 ### 🤓 고민
 ### ⚽ Trouble Shooting
 
-#Back-End
+# Back-End
 ### 📌 Project
 ### 📄 Rules
 ### 📚 Documents
