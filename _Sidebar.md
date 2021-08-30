@@ -1,5 +1,6 @@
 # Front-End
 ### 📌 Project
+- <a href="https://github.com/dltmdrbtjd/HANG/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C">주요 기능 소개</a>
 ### 📄 Rules 
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/Rules">그라운드 룰</a>
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/PR">PR</a>
