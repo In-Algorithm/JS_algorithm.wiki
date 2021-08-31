@@ -23,4 +23,4 @@
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/%EB%A6%AC%EB%8D%95%EC%8A%A4-%EC%BD%94%EB%93%9C-%EA%B0%9C%EC%84%A0">어떻게하면 리덕스 코드를 줄일수 있을까?</a>
 ### ⚽ Trouble Shooting
 - socket.io
-- 로그인 토큰 관련
+- <a href="https://github.com/dltmdrbtjd/HANG/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%86%A0%ED%81%B0-%EA%B4%80%EB%A0%A8%EB%AC%B8%EC%A0%9C">로그인 토큰 관련</a>
