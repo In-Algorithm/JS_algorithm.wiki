@@ -13,7 +13,7 @@
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/Redux-Toolkit">Redux-Toolkit</a>
 - socket.io
 - local https 환경설정
-- TypeScript
+- <a href="https://github.com/dltmdrbtjd/HANG/wiki/TypeScript">TypeScript</a>
 
 ### 🤓 고민
 - 어떻게하면 스타일 코드를 더 효율적으로 작성할 수 있을까?
