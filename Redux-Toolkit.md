@@ -31,3 +31,7 @@ npm install @reduxjs/toolkit
 - useSelector로 컴포넌트에서 state를 가져올때 항상 타입설정을 해줘야하는 번거로움이 있어서 store에 커스텀으로 type도 추가된 selector를 생성하여 사용하였다.
 
 ![스토어 변경완료](https://user-images.githubusercontent.com/59644518/131466510-5952c36f-5023-4de9-9edb-719a3791532c.png)
+
+
+## 출처
+자료 : https://redux-toolkit.js.org/
