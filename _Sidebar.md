@@ -19,7 +19,7 @@
 - 어떻게하면 스타일 코드를 더 효율적으로 작성할 수 있을까?
 - 어떻게하면 이미지 로드를 더 자연스럽고 빨리할 수 있을까?
 - 한 페이지 내에서 state 전파를 최소화 할 수 있는 방법은?
-- 서버에 요청을 줄일 방법은 무엇일까?
+- <a href="https://github.com/dltmdrbtjd/HANG/wiki/%EC%84%9C%EB%B2%84%EC%9A%94%EC%B2%AD-%EC%B5%9C%EC%86%8C%ED%99%94">서버에 요청을 줄일 방법은 무엇일까?</a>
 - 어떻게하면 리덕스 코드를 줄일수 있을까?
 ### ⚽ Trouble Shooting
 - socket.io
