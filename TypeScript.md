@@ -29,3 +29,6 @@ npx create-react-app my-app --template cra-template-pwa-typescript
 <img width="215" alt="타입정리2" src="https://user-images.githubusercontent.com/59644518/131467794-8d06ff27-4c2c-4c8b-b154-69bb11370a5f.png">
 <img width="218" alt="타입정리3" src="https://user-images.githubusercontent.com/59644518/131467801-2fe7e0f5-4773-42df-a818-6487f77c3935.png">
 <img width="206" alt="타입정리" src="https://user-images.githubusercontent.com/59644518/131467610-e7c0feab-63cf-4777-bb82-04650419d398.png">
+
+
+자료 : https://heropy.blog/2020/01/27/typescript/ , https://www.typescriptlang.org/
