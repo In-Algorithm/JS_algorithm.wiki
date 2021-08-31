@@ -9,7 +9,7 @@
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98">코딩 컨벤션</a>
 ### 📚 Documents
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/PWA">PWA</a>
-- 프로젝트 설정
+- <a href="https://github.com/dltmdrbtjd/HANG/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95">프로젝트 설정</a>
 - redux-toolkit
 - socket.io
 - local https 환경설정
