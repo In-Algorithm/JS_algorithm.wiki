@@ -3,7 +3,6 @@
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C">주요 기능 소개</a>
 - 기술 선정 이유
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/%EA%B8%B0%EC%88%A0-%ED%8A%B9%EC%9E%A5%EC%A0%90">기술 특장점</a>
-- 작업 분배
 ### 📄 Rules 
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/Rules">그라운드 룰</a>
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/PR">PR</a>
