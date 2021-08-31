@@ -20,7 +20,7 @@
 - 어떻게하면 이미지 로드를 더 자연스럽고 빨리할 수 있을까?
 - 한 페이지 내에서 state 전파를 최소화 할 수 있는 방법은?
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/%EC%84%9C%EB%B2%84%EC%9A%94%EC%B2%AD-%EC%B5%9C%EC%86%8C%ED%99%94">서버에 요청을 줄일 방법은 무엇일까?</a>
-- 어떻게하면 리덕스 코드를 줄일수 있을까?
+- <a href="https://github.com/dltmdrbtjd/HANG/wiki/%EB%A6%AC%EB%8D%95%EC%8A%A4-%EC%BD%94%EB%93%9C-%EA%B0%9C%EC%84%A0">어떻게하면 리덕스 코드를 줄일수 있을까?</a>
 ### ⚽ Trouble Shooting
 - socket.io
 - 로그인 토큰 관련
