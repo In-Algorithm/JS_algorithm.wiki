@@ -11,7 +11,7 @@
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/PWA">PWA</a>
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95">프로젝트 설정</a>
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/Redux-Toolkit">Redux-Toolkit</a>
-- socket.io
+- <a href="https://github.com/dltmdrbtjd/HANG/wiki/socket.io">socket.io</a>
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/local-https-%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95">local https 환경설정</a>
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/TypeScript">TypeScript</a>
 
