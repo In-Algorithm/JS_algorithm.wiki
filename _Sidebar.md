@@ -25,10 +25,3 @@
 ### ⚽ Trouble Shooting
 - socket.io
 - 로그인 토큰 관련
-
-# Back-End
-### 📌 Project
-### 📄 Rules
-### 📚 Documents
-### 🤓 고민
-### ⚽ Trouble Shooting
