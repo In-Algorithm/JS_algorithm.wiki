@@ -25,3 +25,9 @@ npm install @reduxjs/toolkit
 - createAsyncThunk: 작업 유형 문자열과 약속을 반환하는 함수를 수락하고 pending/fulfilled/rejected해당 약속을 기반으로 작업 유형 을 전달하는 썽크를 생성합니다.
 - createEntityAdapter: 스토어에서 정규화된 데이터를 관리하기 위해 재사용 가능한 리듀서 및 셀렉터 세트를 생성합니다.
 - createSelector유틸리티 로부터 재 선택 라이브러리는, 사용의 용이성을 위해 재수출.
+
+## store
+- 리팩토링과정에서 reudx-toolkit에서 제공하는 기능들로 스토어를 다시 생성하였다.
+- useSelector로 컴포넌트에서 state를 가져올때 항상 타입설정을 해줘야하는 번거로움이 있어서 store에 커스텀으로 type도 추가된 selector를 생성하여 사용하였다.
+
+![스토어 변경완료](https://user-images.githubusercontent.com/59644518/131466510-5952c36f-5023-4de9-9edb-719a3791532c.png)
