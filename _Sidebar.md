@@ -1,14 +1,32 @@
 # Front-End
 ### 📌 Project
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C">주요 기능 소개</a>
+- 기술 선정 이유
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/%EA%B8%B0%EC%88%A0-%ED%8A%B9%EC%9E%A5%EC%A0%90">기술 특장점</a>
+- 작업 분배
 ### 📄 Rules 
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/Rules">그라운드 룰</a>
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/PR">PR</a>
 - <a href="https://github.com/dltmdrbtjd/HANG/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98">코딩 컨벤션</a>
 ### 📚 Documents
+- PWA
+- 프로젝트 설정
+- redux-toolkit
+- socket.io
+- local https 환경설정
+- TypeScript
+
 ### 🤓 고민
+- 어떻게하면 스타일 코드를 더 효율적으로 작성할 수 있을까?
+- 어떻게하면 이미지 로드를 더 자연스럽고 빨리할 수 있을까?
+- 한 페이지 내에서 state 전파를 최소화 할 수 있는 방법은?
+- 페이지 리렌더링 횟수를 최소화할 수 있는 방법은?
+- api 통신은 꼭 전역 상태로 관리되어야 할까?
+- 서버에 요청을 줄일 방법은 무엇일까?
+- 어떻게하면 리덕스 코드를 줄일수 있을까?
 ### ⚽ Trouble Shooting
+- socket.io
+- 로그인 토큰 관련
 
 # Back-End
 ### 📌 Project
