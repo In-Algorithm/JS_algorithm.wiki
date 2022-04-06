@@ -1,13 +1,19 @@
 ## 📌 팀원소개
 ### 프론트엔드
-- 이승규 : https://github.com/dltmdrbtjd
-- 홍성훈 : https://github.com/HseongH
+
+- 이도경 : https://github.com/dokyunglee0905
+- 이상봉 : https://github.com/borobong2
+- 정소윤 : https://github.com/soyoonJ
+
 ### 백엔드
-- 고수진 : https://github.com/soujinko
-- 변정섭 : https://github.com/BJS-kr
+
+- BackEnd github :
+- 진상혁 : https://github.com/Sinclebear
+- 김지섭 : https://github.com/rednada1708
+- 유주현 : https://github.com/bgg01555
 
 ## 🛠 Front-End 기술스택
-<img src="https://user-images.githubusercontent.com/59644518/131254702-f92170c3-6c53-4b5f-ae77-ee3eb58e71c7.png" width="571px" height="376px" />
+<img src="" width="571px" height="376px" />
 
 ## 🔎 프로젝트 구조
-![프로젝트 구조](https://user-images.githubusercontent.com/59644518/131346644-bd48d5ac-720e-44f8-934d-62a0cd7e1a9c.png)
+![프로젝트 구조](https://user-images.githubusercontent.com/96245651/161949137-31e75e75-f624-4d7b-b058-f6d842697855.jpg)
