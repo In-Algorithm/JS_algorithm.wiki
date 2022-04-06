@@ -2,7 +2,7 @@
 
 이번 프로젝트의 로그인 구현을 Set_cookie 방식으로 진행하였는데, 구글의 SameSite 설정이 Lax로 변경되면서 cross origin에서 HTTP 통신은 가능하지만 cookie를 전달받아 브라우저에 저장하지 못하게 되었습니다. 이를 해결하기 위해선 SameSite 설정을 none으로 바꾸고 HTTPS 연결이 필요함을 나타내는 Secure 특성을 태깅해야 하기 때문에 로컬 환경을 https로 설정해야 했습니다.
 
----
+----
 
 ## 1. 윈도우 패키지 관리자 chocolatey 설치하기
 
