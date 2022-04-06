@@ -1,4 +1,4 @@
-- PR은 LeeSeungGyu에게 먼저 보낸후 리뷰하고 머지
+- PR은 dokyung branch에 먼저 보낸후 리뷰하고 머지
    - 컨플릭 발생시 충돌 해결후 merge
 
 - pr시 이전 내용가 중복되는 경우 특정 메시지만 보내기
